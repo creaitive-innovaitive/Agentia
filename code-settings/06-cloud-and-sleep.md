@@ -1,0 +1,7 @@
+# Cloud, sleep and environments
+
+**Let cloud sessions use this computer**. Cloud sessions normally run on Anthropic's servers. This lets them reach back and edit files and run commands anywhere on this Mac. The row adds that in auto mode they do not ask permission. Not documented beyond the label. Keep off; it is a large grant for a convenience you probably do not need.
+
+**Keep computer awake for Claude Code**. Stops the Mac sleeping while a session is working, so long tasks finish. The row notes Remote Control cannot reach a sleeping computer, and links to Keep awake (a stronger always-awake option). While working is the right default: it is automatic and does not drain battery when idle. Choose the always-awake option only if you rely on the phone reaching the Mac while it is idle, and then keep it plugged in. Not documented in the official docs.
+
+**Cloud environments**. A cloud environment is the setup a cloud session runs in: network access level, environment variables and setup scripts. The starting one is named Default with "Limited access". Limited access reaches package registries, GitHub, common cloud SDKs and domains you list. Full access reaches any website, which widens what a prompt injection could send data to. Keep Limited, and put secrets in the environment's network-secrets field, where the proxy attaches them outside the VM, rather than in environment variables Claude can read.
